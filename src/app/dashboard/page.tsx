@@ -145,7 +145,7 @@ export default function DashboardPage() {
     }
   };
 
-  const handleHabitClick = async (quest: Quest, direction: 'plus' | 'direction', e: React.MouseEvent) => {
+  const handleHabitClick = async (quest: Quest, direction: 'plus' | 'minus', e: React.MouseEvent) => {
     try {
       const res = await fetch('/api/quests', {
         method: 'PUT',
