@@ -1,0 +1,126 @@
+.faqContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titleArea {
+  text-align: center;
+}
+
+.titleArea h2 {
+  font-family: var(--font-rpg), monospace;
+  font-size: 20px;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.titleArea p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.accordions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.accordionCard {
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.cardOpen {
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-glow);
+}
+
+.questionBtn {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text-main);
+  transition: background var(--transition-fast);
+}
+
+.questionBtn:hover {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.questionText {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.25px;
+}
+
+.arrow {
+  font-size: 11px;
+  color: var(--text-muted);
+  transition: transform var(--transition-normal);
+}
+
+.answerWrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.answerOpen {
+  max-height: 500px; /* high enough for FAQ content */
+}
+
+.answerContent {
+  padding: 0 24px 24px 24px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.02);
+  padding-top: 16px;
+}
+
+.answerContent p {
+  margin-bottom: 12px;
+}
+
+.answerContent p:last-child {
+  margin-bottom: 0;
+}
+
+.faqList {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.faqList li {
+  margin-bottom: 4px;
+}
+
+.codeBlock {
+  display: block;
+  font-family: var(--font-rpg), monospace;
+  font-size: 11px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+  color: var(--secondary);
+  padding: 8px 16px;
+  border-radius: 6px;
+  margin: 12px 0;
+  text-align: center;
+}
+
+.warningText {
+  color: var(--red);
+  font-weight: 700;
+}

@@ -1,0 +1,245 @@
+.leaderboardContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.titleArea {
+  text-align: center;
+}
+
+.titleArea h2 {
+  font-family: var(--font-rpg), monospace;
+  font-size: 20px;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.titleArea p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Control Bar styling */
+.controlBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 24px;
+  flex-wrap: wrap;
+}
+
+.searchInput {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  flex: 1;
+  min-width: 200px;
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.selectFilter {
+  background: rgba(18, 16, 28, 0.85);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.selectFilter:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.sortToggle {
+  display: flex;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.sortBtn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.activeSort {
+  background: var(--bg-card);
+  color: var(--secondary);
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.15);
+}
+
+/* Table styling */
+.tableWrapper {
+  overflow-x: auto;
+  padding: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: 16px 20px;
+  font-size: 14px;
+}
+
+.table th {
+  font-family: var(--font-rpg), monospace;
+  font-size: 10px;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.playerRow {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+  transition: background var(--transition-fast);
+}
+
+.playerRow:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.currentUserRow {
+  background: rgba(6, 182, 212, 0.05);
+  border: 1px solid rgba(6, 182, 212, 0.3) !important;
+}
+
+.currentUserRow:hover {
+  background: rgba(6, 182, 212, 0.08);
+}
+
+.rankCell {
+  width: 80px;
+}
+
+.rankBadge {
+  font-weight: 700;
+}
+
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.youBadge {
+  font-size: 9px;
+  font-weight: 800;
+  background: var(--green);
+  color: var(--bg-deep);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.classCell {
+  font-weight: 500;
+}
+
+.levelCell {
+  font-family: var(--font-rpg), monospace;
+  font-size: 11px;
+}
+
+.goldCell {
+  font-family: var(--font-rpg), monospace;
+  font-size: 11px;
+  color: var(--gold);
+}
+
+.gearCell {
+  font-family: var(--font-rpg), monospace;
+  font-size: 11px;
+  color: var(--secondary);
+}
+
+.statusDot {
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.statusDot::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.status-online::before {
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green);
+}
+
+.status-questing::before {
+  background: var(--gold);
+  box-shadow: 0 0 8px var(--gold);
+}
+
+.status-resting::before {
+  background: var(--text-muted);
+}
+
+.emptyRow {
+  text-align: center;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 40px 0;
+}
+
+@media (max-width: 768px) {
+  .controlBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .selectFilter {
+    width: 100%;
+  }
+  .sortToggle {
+    width: 100%;
+  }
+  .sortBtn {
+    flex: 1;
+    text-align: center;
+  }
+}
